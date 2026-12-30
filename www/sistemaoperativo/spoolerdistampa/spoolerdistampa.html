@@ -1,0 +1,70 @@
+<html>
+	<head>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0-beta/css/materialize.min.css">
+		<body>
+		
+			<!----------------------------!-->
+		
+			<nav class="nav-extended">
+				<div class="nav-wrapper">
+					<ul id="nav-mobile" class="leftt hide-on-med-and-down">
+						<li><a href="../../index.html">Home</a></li>
+						<li><a href="../../linux/linux.html">Linux</a></li>
+						<li><a href="../../windowsshell/windowsshell.html">Windows Shell</a></li>
+					</ul>
+				</div>
+				<div class="nav-content">
+					<ul class="tabs tabs-transparent" align = "center">
+						<center>
+							<li class="tab"><a class="waves-effect" href="../kernel/kernel.html">Kernel</a></li>
+							<li class="tab"><a class="waves-effect" href="../scheduler/scheduler.html">Scheduler</a></li>
+							<li class="tab"><a class="waves-effect" href="../gestoredimemoria/gestoredimemoria.html">Gestore di memoria</a></li>
+							<li class="tab"><a class="waves-effect" href="../filesystem/filesystem.html">File System</a></li>
+							<li class="tab"><a class="waves-effect" href="../interfacciautente/interfacciautente.html">Interfaccia utente</a></li>
+							<li class="tab"><a class="active" href="../spoolerdistampa/spoolerdistampa.html">Spooler di stampa</a></li>
+						</center>
+					</ul>
+				</div>
+			</nav>
+  
+			<!----------------------------!-->
+		
+	<div class="row">
+    <div class="col s12">
+      <div class="card-panel white">
+        <span class="black-text">
+			<p>
+				Lo spooler di stampa è stato storicamente il primo modulo esterno del sistema operativo ad essere implementato, per risolvere il problema della gestione delle stampe su carta. Infatti, essendo le stampanti elettromeccaniche dei dispositivi molto lenti, i primi programmi per elaboratore dovevano necessariamente sprecare molto tempo di CPU, estremamente prezioso all'epoca, per controllare la stampante ed inviarle i dati. Riceve dunque dai programmi i dati da stampare e li stampa in successione, permettendo ai programmi di proseguire senza dover attendere la fine del processo di stampa.
+
+Quindi venne ideato un programma separato, che girava con una priorità molto bassa e che era visto dagli altri programmi come una normale stampante: in realtà invece lo spooler accumulava i dati che un programma doveva stampare in una apposita area di memoria RAM, e poi si faceva carico del processo di stampa vero e proprio lasciando gli altri programmi liberi di continuare la loro esecuzione.
+			</p>
+		</span>
+      </div>
+    </div>
+	</div>
+		
+<center>
+ <ul class="pagination">
+   <li class="active"><a href="spoolerdistampa.html">1</a></li>
+ </ul>
+</center>
+
+<footer class="page-footer">
+    <div class="container">
+        <div class="row">
+			<div class="col l6 s12">
+				<h5 class="white-text">Sistema Operativo</h5>
+                <p class="grey-text text-lighten-4">Relazione sul sistema operativo e i suoi moduli</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer-copyright">
+        <div class="container">
+            2018 Alessio Meloni
+        </div>
+    </div>
+</footer>
+        
+		</body>
+	</head>
+</html>

@@ -1,0 +1,89 @@
+<html>
+	<head>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0-beta/css/materialize.min.css">
+		<body>
+		
+			<!----------------------------!-->
+		
+			<nav class="nav-extended">
+				<div class="nav-wrapper">
+					<ul id="nav-mobile" class="leftt hide-on-med-and-down">
+						<li><a href="../../index.html">Home</a></li>
+						<li><a href="../../linux/linux.html">Linux</a></li>
+						<li><a href="../../windowsshell/windowsshell.html">Windows Shell</a></li>
+					</ul>
+				</div>
+				<div class="nav-content">
+					<ul class="tabs tabs-transparent" align = "center">
+						<center>
+							<li class="tab"><a class="active" href="kernel.html">Kernel</a></li>
+							<li class="tab"><a class="waves-effect" href="../scheduler/scheduler.html">Scheduler</a></li>
+							<li class="tab"><a class="waves-effect" href="../gestoredimemoria/gestoredimemoria.html">Gestore di memoria</a></li>
+							<li class="tab"><a class="waves-effect" href="../filesystem/filesystem.html">File System</a></li>
+							<li class="tab"><a class="waves-effect" href="../interfacciautente/interfacciautente.html">Interfaccia utente</a></li>
+							<li class="tab"><a class="waves-effect" href="../spoolerdistampa/spoolerdistampa.html">Spooler di stampa</a></li>
+						</center>
+					</ul>
+				</div>
+			</nav>
+  
+			<!----------------------------!-->
+		
+	<div class="row">
+    <div class="col s12">
+      <div class="card-panel white">
+        <span class="black-text">
+			<p>
+				<b>Tipologie di Kernel:</b>
+				<br>
+				<br>
+				Ad oggi si contano 5 tipi di kernel a seconda di come viene gestito l'accesso diretto alle risorse hardware: monolitico, microkernel, kernel ibrido, nanokernel ed esokernel. Tra questi, i più conosciuti e utilizzati sono il kernel monolitico e il kernel ibrido.
+				<br>
+				<br>
+				<b>Kernel Monolitico:</b>
+				<br>
+				<br>
+				Un kernel monolitico, come il kernel Linux o il kernel FreeBSD, contiene in un unico file tutte le funzioni primarie di un sistema operativo e i driver delle varie periferiche collegate al computer. Questa tipologia di kernel è composta da vari moduli, uno per ciascuna delle funzioni da svolgere o per ciascuna delle periferiche da gestire. Maggiore sarà il numero di moduli che lo compongono, maggiore sarà la grandezza del file risultante e maggiore il tempo richiesto al sistema per caricarlo in memoria.
+				<br>
+				<center><img class="responsive-img" src="http://www.fastweb.it/var/storage_feeds/CMS/articoli/bcf/bcfec122af48c7cc9c8181f22ec0e64e/monolithic.png"></center>
+				<br>
+				<br>
+				<b>Mirokernel:</b>
+				<br>
+				<br>
+				Mentre il kernel monolitico contiene tutti i moduli necessari al funzionamento del computer, un microkernel implementa solamente alcune funzioni basilari come la gestione della memoria, il multitasking e la comunicazione tra processi demandando le altre funzionalità a programmi terzi chiamati server.
+				<br>
+				<center><img class="responsive-img" src="http://www.fastweb.it/var/storage_feeds/CMS/articoli/bcf/bcfec122af48c7cc9c8181f22ec0e64e/500px-Kernel-microkernel.svg.png"></center>
+			</p>
+		</span>
+      </div>
+    </div>
+	</div>
+		
+<center>
+ <ul class="pagination">
+   <li class="waves-effect"><a href="kernel.html">1</a></li>
+   <li class="active"><a href="kernel1.html">2</a></li>
+   <li class="waves-effect"><a href="kernel2.html">3</a></li>
+ </ul>
+</center>
+
+<footer class="page-footer">
+    <div class="container">
+        <div class="row">
+			<div class="col l6 s12">
+				<h5 class="white-text">Sistema Operativo</h5>
+                <p class="grey-text text-lighten-4">Relazione sul sistema operativo e i suoi moduli</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer-copyright">
+        <div class="container">
+            2018 Alessio Meloni
+        </div>
+    </div>
+</footer>
+        
+		</body>
+	</head>
+</html>

@@ -1,0 +1,86 @@
+<html>
+	<head>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0-beta/css/materialize.min.css">
+		<body>
+		
+			<!----------------------------!-->
+		
+			<nav class="nav-extended">
+				<div class="nav-wrapper">
+					<ul id="nav-mobile" class="leftt hide-on-med-and-down">
+						<li><a href="../../index.html">Home</a></li>
+						<li><a href="../../linux/linux.html">Linux</a></li>
+						<li><a href="../../windowsshell/windowsshell.html">Windows Shell</a></li>
+					</ul>
+				</div>
+				<div class="nav-content">
+					<ul class="tabs tabs-transparent" align = "center">
+						<center>
+							<li class="tab"><a class="active" href="kernel.html">Kernel</a></li>
+							<li class="tab"><a class="waves-effect" href="../scheduler/scheduler.html">Scheduler</a></li>
+							<li class="tab"><a class="waves-effect" href="../gestoredimemoria/gestoredimemoria.html">Gestore di memoria</a></li>
+							<li class="tab"><a class="waves-effect" href="../filesystem/filesystem.html">File System</a></li>
+							<li class="tab"><a class="waves-effect" href="../interfacciautente/interfacciautente.html">Interfaccia utente</a></li>
+							<li class="tab"><a class="waves-effect" href="../spoolerdistampa/spoolerdistampa.html">Spooler di stampa</a></li>
+						</center>
+					</ul>
+				</div>
+			</nav>
+  
+			<!----------------------------!-->
+		
+	<div class="row">
+    <div class="col s12">
+      <div class="card-panel white">
+        <span class="black-text">
+			<p>
+				<b><align="left">Kernel Ibridi:</align></b>
+				<br>
+				<br>
+				Utilizzati nella gran parte dei sistemi operativi commerciali i kernel di Microsoft Windows e Mac OS sono entrambi ibridi possono essere considerati come un'estensione dei microkernel: l'approccio strutturale è più o meno lo stesso, ma il kernel ibrido è formato da un numero maggiore di “moduli primari”.
+				Al suo interno vengono caricati alcuni moduli ritenuti “non essenziali” che però permettono un netto miglioramento nella gestione delle risorse e quindi nelle prestazioni generali del sistema. Sarà compito del gestore del sistema o dello sviluppatore del sistema operativo fare in modo che il numero di moduli sia il minore possibile.
+				<br>
+				<center><img class="responsive-img" src="http://www.fastweb.it/var/storage_feeds/CMS/articoli/bcf/bcfec122af48c7cc9c8181f22ec0e64e/500px-Kernel-hybrid.svg.png"></center>
+				<br>
+				<br>
+				<b><align="left">Esokernel:</align></b>
+				<br>
+				<br>
+				Questi operano una sorta di filtro tra parte software e parte hardware del sistema, “nascondendo” ai programmi le risorse hardware a loro disposizione o che stanno utilizzando. Ad esempio, un programma in esecuzione non potrà conoscere in quale parte di memoria è stata allocato o in quale settore del disco è stato scritto un file ad esso collegato.
+				<br>
+				<b>Questa scelta è dettata principalmente da ragioni di sicurezza: </b>il kernel si occupa sia della gestione delle risorse sia dei rischi connessi con l'esecuzione dei programmi potenzialmente dannosi, tentando di minimizzarli il più possibile.
+				<br>
+				<center><img class="responsive-img" src="http://www.fastweb.it/var/storage_feeds/CMS/articoli/bcf/bcfec122af48c7cc9c8181f22ec0e64e/Kernel-exo.png"></center>
+			</p>
+		</span>
+      </div>
+    </div>
+	</div>
+		
+<center>
+ <ul class="pagination">
+   <li class="waves-effect"><a href="kernel.html">1</a></li>
+   <li class="waves-effect"><a href="kernel1.html">2</a></li>
+   <li class="active"><a href="kernel2.html">3</a></li>
+ </ul>
+</center>
+
+<footer class="page-footer">
+    <div class="container">
+        <div class="row">
+			<div class="col l6 s12">
+				<h5 class="white-text">Sistema Operativo</h5>
+                <p class="grey-text text-lighten-4">Relazione sul sistema operativo e i suoi moduli</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer-copyright">
+        <div class="container">
+            2018 Alessio Meloni
+        </div>
+    </div>
+</footer>
+        
+		</body>
+	</head>
+</html>
