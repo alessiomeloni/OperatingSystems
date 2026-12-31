@@ -14,11 +14,11 @@ Open `www/index.html` in a browser. Some pages say "QUESTA PAGINA E' ANCORA IN C
 
 - Nothing. It was already perfect. Almost.
 
-The first commit is the code as I wrote it, without keys and personal data. The second commit is the small push that it needed to start again.
+The first commit is the code as I wrote it. The second commit is the small push that it needed to start again.
 
 ## Vintage code, handle with care
 
-I wrote this in 2018, when I was a kid with a lot of enthusiasm and very little experience.
+I wrote this in 2018, with a lot of enthusiasm, some experience and still a lot to learn.
 No AI, no autocomplete that thinks for you: only me, a search engine and too many `print()`.
 
 It is not perfect. There are strange names, brave decisions and comments that I would not write today.
